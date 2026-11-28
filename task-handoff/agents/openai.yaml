@@ -1,0 +1,3 @@
+interface:
+  display_name: "Task Handoff"
+  short_description: "Create durable task handoffs for continued work"

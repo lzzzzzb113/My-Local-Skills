@@ -1,0 +1,3 @@
+interface:
+  display_name: "Session Recap"
+  short_description: "Summarize completed and ongoing session work"
