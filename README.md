@@ -23,6 +23,7 @@
 | `neon-postgres-egress-optimizer` | 诊断并减少 Postgres 查询过量取数和网络传输。 | `$neon-postgres-egress-optimizer` |
 | `node-repl-path-repair` | 修复 Windows 上 node_repl MCP 的失效运行时路径。 | `$node-repl-path-repair` |
 | `ponytail` | 用最小可靠改动完成编码、重构或排错。 | `/ponytail`、`/ponytail lite`、`/ponytail ultra`；退出：`normal mode` |
+| `linkedin-apply-for-agents` | 按投递地区使用 LinkedIn；香港地区自动加 JobsDB。先收集简历、地区、岗位范围和求职条件，再按限制搜索、投递、去重并跟踪。 | `$linkedin-apply-for-agents` 或 `$hk-auto-apply` |
 | `session-recap` | 总结会话或任务的结果、变更、验证和未完成事项。 | `$session-recap` |
 | `task-handoff` | 整理可供同事或新会话继续工作的交接信息。 | `$task-handoff` |
 
@@ -47,8 +48,9 @@ My-Local-Skills/
 ├── neon-postgres-egress-optimizer/
 ├── node-repl-path-repair/
 ├── ponytail/
+├── linkedin-apply-for-agents/
 ├── session-recap/
 └── task-handoff/
 ```
 
-本仓库包含 `C:\Users\32700\.codex\skills` 下的 13 个非 `.system` skill 文件夹。`.system` skills 由 Codex 安装程序管理，未复制进仓库。
+本仓库包含 `C:\Users\32700\.codex\skills` 下的 13 个非 `.system` skill 文件夹，以及后续从 GitHub 安装的 `linkedin-apply-for-agents`。`.system` skills 由 Codex 安装程序管理，未复制进仓库。
