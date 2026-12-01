@@ -18,6 +18,7 @@
 | `context-optimization` | 优化上下文预算、检索范围、内容分区及 token 使用。 | `$context-optimization` |
 | `filesystem-context` | 用文件保存并按需检索长任务的上下文和工具输出。 | `$filesystem-context` |
 | `find-skills` | 按需求搜索可安装的 agent skills。 | `$find-skills` |
+| `humanizer-zh` | 编辑中文文章、评论和文档，去除空话、重复及模板化表达，同时保留事实、确定程度和作者声音。 | `$humanizer-zh` |
 | `geo-content-optimizer` | 迁移提示，指向该 skill 的新上游位置。 | `$geo-content-optimizer` |
 | `Markdown` | 在 assistant-ui/React 消息组件中配置 Markdown、代码高亮、数学公式、Mermaid 或 Streamdown。 | `$markdown` |
 | `neon-postgres-egress-optimizer` | 诊断并减少 Postgres 查询过量取数和网络传输。 | `$neon-postgres-egress-optimizer` |
@@ -44,6 +45,7 @@ My-Local-Skills/
 ├── filesystem-context/
 ├── find-skills/
 ├── geo-content-optimizer/
+├── humanizer-zh/
 ├── Markdown/
 ├── neon-postgres-egress-optimizer/
 ├── node-repl-path-repair/
@@ -53,4 +55,4 @@ My-Local-Skills/
 └── task-handoff/
 ```
 
-本仓库包含 `C:\Users\32700\.codex\skills` 下的 13 个非 `.system` skill 文件夹，以及后续从 GitHub 安装的 `linkedin-apply-for-agents`。`.system` skills 由 Codex 安装程序管理，未复制进仓库。
+本仓库包含 `C:\Users\32700\.codex\skills` 下的 13 个非 `.system` skill 文件夹，以及后续从 GitHub 安装的 `linkedin-apply-for-agents` 和 `humanizer-zh`。`.system` skills 由 Codex 安装程序管理，未复制进仓库。
